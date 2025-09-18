@@ -3,7 +3,7 @@ import Slider from "./components/Slider";
 import Footer from "./components/Footer";
 import Products from "./components/Products";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import About from "./pages/About";
+import About from "./Pages/About";
 import Contact from "./Pages/Contact";
 import Login from "./Pages/Login";
 import Register from "./Pages/Register";
